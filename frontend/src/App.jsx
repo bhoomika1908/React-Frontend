@@ -7,7 +7,7 @@ import Toolbar from "@mui/material/Toolbar";
 import Typography from "@mui/material/Typography";
 import InputBase from "@mui/material/InputBase";
 import TaskManager from "./components/Taskmanager";
-import "./components/taskmanager.css";
+import "./components/Taskmanager.css";
 
 const Search = styled("div")(({ theme }) => ({
   position: "relative",
